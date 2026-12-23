@@ -1,11 +1,12 @@
 {
-  "codigo": 4,
-  "nome": "0.4.0",
+  "codigo": 5,
+  "nome": "0.5.0",
   "novidades": [
-    "Cartão Conheça o seu carro, com pontos bons, pontos fracos e cuidados",
-    "Consumo do Inmetro em parte dos modelos"
+    "Abertura nova: a chave gira até o logo se despedaçar",
+    "Anúncios de tela cheia dos apps da Vættir",
+    "Logos do Ei João e do Tupã Estelar mais nítidos"
   ],
-  "arquivo": "AutoRuna-teste-0.4.0.apk",
-  "tamanho": 19528509,
-  "sha256": "9ada5af5a6db397fb110ee703b14f1673142af408eef09ec5ff6246ad9f950f1"
+  "arquivo": "AutoRuna-teste-0.5.0.apk",
+  "tamanho": 19836595,
+  "sha256": "1e7da12838b080a1b8013b69afd167585d53773d4d6abea4a3e22b8e6b5c6633"
 }
