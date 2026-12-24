@@ -1,12 +1,13 @@
 {
-  "codigo": 5,
-  "nome": "0.5.0",
+  "codigo": 6,
+  "nome": "0.6.0",
   "novidades": [
-    "Abertura nova: a chave gira até o logo se despedaçar",
-    "Anúncios de tela cheia dos apps da Vættir",
-    "Logos do Ei João e do Tupã Estelar mais nítidos"
+    "Scanner do carro: conecte um aparelho OBD2 pelo Bluetooth",
+    "Dados ao vivo e falhas explicadas em linguagem simples",
+    "Aviso para tirar o aparelho quando o carro for ficar parado",
+    "Carro de exemplo para ver as telas sem o aparelho"
   ],
-  "arquivo": "AutoRuna-teste-0.5.0.apk",
-  "tamanho": 19836595,
-  "sha256": "1e7da12838b080a1b8013b69afd167585d53773d4d6abea4a3e22b8e6b5c6633"
+  "arquivo": "AutoRuna-teste-0.6.0.apk",
+  "tamanho": 19918819,
+  "sha256": "3ebb6eb35d3048d85782eb9379ee2a038a72b8318c3cc74a990bfb0bbf7f7788"
 }
