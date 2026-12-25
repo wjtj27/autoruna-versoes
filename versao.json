@@ -1,13 +1,11 @@
 {
-  "codigo": 6,
-  "nome": "0.6.0",
+  "codigo": 7,
+  "nome": "0.7.0",
   "novidades": [
-    "Scanner do carro: conecte um aparelho OBD2 pelo Bluetooth",
-    "Dados ao vivo e falhas explicadas em linguagem simples",
-    "Aviso para tirar o aparelho quando o carro for ficar parado",
-    "Carro de exemplo para ver as telas sem o aparelho"
+    "Anúncios do Google, com os da Vættir de reserva",
+    "Conexão com o scanner do carro, ainda em teste"
   ],
-  "arquivo": "AutoRuna-teste-0.6.0.apk",
-  "tamanho": 19918819,
-  "sha256": "3ebb6eb35d3048d85782eb9379ee2a038a72b8318c3cc74a990bfb0bbf7f7788"
+  "arquivo": "AutoRuna-teste-0.7.0.apk",
+  "tamanho": 25528073,
+  "sha256": "18fbb33ad0579598f5c18d035f03d894f91b9205f349e195c1b3d7087099bafd"
 }
